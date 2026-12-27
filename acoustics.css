@@ -1,0 +1,159 @@
+/* Acoustic research detail and original figure gallery. */
+#acoustics{--rule:color-mix(in srgb,var(--line) 76%,transparent);--small:clamp(13px,1.1vw,14px);color:var(--ink);scroll-margin-top:16px;line-height:1.55}
+#acoustics :is(p,ul,h1,h2,figure),.au-modal{margin:0;padding:0}
+#acoustics button,.au-modal button,.au-modal a{border:0;padding:0;background:none;cursor:pointer;color:inherit;font:inherit;text-decoration:none}
+#acoustics svg,.au-modal svg{flex:none;display:block;width:18px;height:18px}
+#acoustics a{text-decoration:none;color:inherit}
+.au-main{display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);grid-template-rows:auto 1fr;grid-template-areas:"visual intro" "visual papers";column-gap:clamp(30px,4.1vw,60px);align-items:start}
+.au-intro{grid-area:intro}
+.au-kicker,.au-legend,.au-frequency,.au-cite,.au-strip figcaption{font-size:var(--small);color:var(--muted)}
+.au-kicker{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:16px;line-height:1.5}
+.au-kicker span{font-weight:600;color:var(--action)}
+#acoustics .au-title{font-size:clamp(25px,2.55vw,36px);font-weight:700;line-height:1.29;letter-spacing:-.032em;margin:10px 0 14px;text-wrap:balance}
+#acoustics p{font-size:clamp(15px,1.25vw,17px);line-height:1.82;color:var(--fine);overflow-wrap:break-word}
+.au-visual{grid-area:visual;align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.au-model,.au-mode{padding:12px 14px 8px;background:#fff;border:1px solid #e5e7eb;border-radius:16px;text-align:center}
+.au-legend,.au-frequency{color:#575c65;font-size:13px}
+.au-legend{padding:8px 0 4px}
+.au-frequency{display:flex;align-items:center;justify-content:space-evenly;gap:3px;margin:8px -9px 0}
+#acoustics .au-frequency button{min-height:32px;border-radius:7px;padding-inline:7px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#acoustics .au-frequency button[aria-pressed=true],#acoustics .au-frequency button:hover{color:#005ab3;background:#edf5ff;font-weight:550}
+#acoustics .au-shot{display:grid;position:relative;place-items:center;width:100%;cursor:zoom-in;overflow:hidden;background:white;border-radius:9px}
+.au-model img{aspect-ratio:661/295}
+.au-mode img{aspect-ratio:2.54}
+.au-shot img{display:block;width:100%;height:auto;object-fit:contain;filter:none;mix-blend-mode:normal}
+#acoustics .au-shot svg{position:absolute;right:2px;bottom:2px;width:31px;height:31px;padding:6px;background:#ffffffeb;color:#1765b3;opacity:0;border-radius:50%;transition:opacity .22s}
+#acoustics .au-shot:is(:hover,:focus-visible) svg{opacity:1}
+
+.au-main{margin-bottom:clamp(32px,4.3vw,64px)}
+.au-results{grid-area:papers;align-self:end;margin-top:22px}
+#acoustics #papers{display:block;padding:0;margin:0;border:0}
+.au-results li,.au-head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.au-results li{padding:14px 0;border-top:1px solid var(--rule);list-style:none}
+.au-results li:last-child{padding-bottom:0}
+.au-paper-name{font-size:clamp(15px,1.25vw,18px);line-height:1.5;font-weight:600}
+.au-authors{font-size:clamp(14px,1.1vw,15px);line-height:1.5;color:var(--fine);margin-top:4px}
+.au-authors :is(span,strong){white-space:nowrap}
+.au-authors strong{font-weight:700;color:var(--ink)}
+.au-paper time{display:block;margin-top:3px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.au-links,.au-links a,#acoustics .au-all{display:flex;align-items:center;gap:7px}
+.au-links{flex:none}
+#acoustics .au-links a{justify-content:center;color:var(--action);border:1px solid color-mix(in srgb,var(--action) 26%,var(--paper));font-weight:550;font-size:13px;border-radius:9px;height:35px;min-width:68px;gap:5px;transition:background .2s}
+#acoustics .au-links a:hover{background:color-mix(in srgb,var(--action) 7%,var(--paper));border-color:var(--action)}
+#acoustics .au-links svg,#acoustics .au-all svg{width:16px;height:16px}
+.au-study,.au-credit{padding:36px 0;border-top:1px solid var(--rule)}
+#acoustics h2{font-size:clamp(21px,2vw,28px);font-weight:650;letter-spacing:-.02em;line-height:1.35}
+.au-head{margin-bottom:14px}
+.au-head b{font-size:.75em;font-weight:500;color:var(--action);margin-right:.85em;font-variant-numeric:tabular-nums}
+#acoustics .au-all{color:var(--action);font-size:15px;flex-shrink:0;min-height:36px}
+.au-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2vw,28px);margin-block:24px}
+.au-strip .au-shot{aspect-ratio:1.64;border:1px solid #eceef2!important}
+.au-strip .au-shot img{position:absolute;inset:0;height:100%;padding:8px}
+.au-strip figcaption{margin-top:9px;color:var(--fine)}
+.au-strip figcaption span{color:var(--muted);margin-right:5px;white-space:nowrap}
+.au-cite{line-height:1.65;border-left:2px solid var(--line);padding-left:15px}
+#acoustics .au-cite a{color:var(--fine);font-weight:500}
+#acoustics .au-cite svg{display:inline-block;height:14px;width:14px;color:var(--action);vertical-align:-1px}
+#acoustics .au-cite a:hover,#acoustics .au-all:hover{text-decoration:underline;text-underline-offset:4px}
+
+.au-credit{display:grid;grid-template-columns:25% 1fr;gap:20px;padding-bottom:0}
+#acoustics .au-credit ul{padding-left:1.25em;color:var(--fine);line-height:1.9}
+.au-credit li::marker{color:var(--muted)}
+#acoustics p.au-tools{margin-top:14px;font-size:14px;color:var(--muted)}
+.au-study,.au-credit{scroll-margin-top:110px}
+@media(max-width:1000px){
+ .au-frequency span{display:none}
+ .au-main{column-gap:24px}
+ .au-links{gap:5px}
+ #acoustics .au-links a{min-width:59px}
+ #acoustics .au-frequency button{padding-inline:4px;font-size:12px}
+}
+@media(max-width:830px){
+ .au-main{grid-template-columns:100%;grid-template-areas:"intro" "visual" "papers";grid-template-rows:auto;gap:20px}
+ .au-visual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:12px}
+ .au-results{margin-top:0}
+ .au-model,.au-mode{padding:9px 10px 4px}
+ .au-frequency,.au-legend{font-size:12px}
+ .au-credit{grid-template-columns:1fr;gap:12px;font-size:15px}
+ .au-study,.au-credit{padding-block:25px}
+ #acoustics .au-all{font-size:13px;gap:3px}
+ #acoustics .au-head{flex-wrap:wrap;gap:6px}
+ #acoustics .au-title{font-size:clamp(20px,5.65vw,26px);margin-block:8px 12px}
+}
+@media(max-width:700px){
+ .au-strip{grid-template-columns:1fr;max-width:490px;margin-inline:auto;gap:24px}
+ .au-strip figcaption{text-align:center}
+}
+@media(max-width:560px){
+ .au-visual{grid-template-columns:100%;width:100%;max-width:420px;margin:auto;gap:0;border-radius:14px;background:white;border:1px solid #e5e7eb;padding:5px 5px 0}
+ .au-model,.au-mode{border:none;padding:9px 8px}
+ .au-results li{display:block;position:relative;padding:16px 0}
+ .au-results li:last-child{padding-bottom:0}
+ .au-paper time{margin-top:12px;line-height:36px;font-size:12px}
+ .au-links{position:absolute;right:0;bottom:16px}
+ .au-results li:last-child .au-links{bottom:0}
+ #acoustics .au-links a{height:36px;min-width:58px;font-size:12px}
+ #acoustics .au-links svg{width:14px;height:14px}
+ #acoustics h2{font-size:19px}
+}
+@media(max-width:380px){
+ #acoustics .au-links a{min-width:46px}
+ #acoustics .au-links svg{display:none}
+ .au-paper time{font-size:11px}
+}
+@media(max-width:315px){
+ .au-links{position:static}
+}
+html.au-locked{overflow:hidden}
+.au-modal{border:0;inset:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:transparent;color:var(--ink);font:15px/1.4 var(--type);color-scheme:light}
+.au-modal::backdrop{background:#10182499}
+.au-modal[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;animation:au-appear .24s ease}
+@keyframes au-appear{from{opacity:0;transform:scale(.985)}}
+.au-toolbar{display:flex;align-items:center;justify-content:center;gap:4px;flex:none;color:#212832;background:#fffffff2;backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%)}
+.au-toolbar{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom));border-radius:60px;padding:4px 9px;box-shadow:0 2px 12px #1f324629;max-width:98vw}
+.au-modal [data-action]{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:inherit}
+.au-modal [data-action]:is(:hover,:focus-visible,[aria-pressed=true]){background:#dbe9fa;color:#0066cc}
+.au-modal button:disabled{opacity:.34}
+.au-toolbar output{font-size:14px;font-variant-numeric:tabular-nums;min-width:54px;text-align:center}
+.au-stage{display:grid;place-items:center;width:100%;touch-action:none;overflow:hidden;user-select:none;grid-template-rows:100%;height:calc(100% - 126px - env(safe-area-inset-bottom));margin:0 0 calc(126px + env(safe-area-inset-bottom))}
+.au-stage img{display:block;max-width:92vw;max-height:94%;width:auto;height:auto;min-height:0;object-fit:contain;background:white;box-shadow:0 5px 30px #0002;border-radius:8px;touch-action:none;-webkit-touch-callout:none}
+.au-notes{position:absolute;bottom:calc(75px + env(safe-area-inset-bottom));max-width:94%;border-radius:12px;color:white;background:#101824bf;padding:6px 14px;text-align:center;font-size:14px}
+@media(max-width:760px),(max-height:490px){
+ .au-modal [data-action]{width:36px;height:38px}
+ .au-toolbar{gap:1px;padding:3px 6px}
+ .au-toolbar output{min-width:46px;font-size:13px}
+ .au-notes{font-size:13px;bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+@media(max-width:350px){.au-modal [data-action]{width:32px}}
+@media(prefers-reduced-motion:reduce){
+ #acoustics *, .au-modal[open]{transition:none!important;animation:none}
+}
+
+.au-gallery::backdrop{background:#131b29e6}
+.au-gallery .au-notes{background:none}
+
+.au-pick-model{display:none}
+@media(max-width:560px){
+ .au-frequency span{display:none}
+ .au-pick-model{display:inline-block}
+ .au-main{gap:16px}
+ .au-visual{position:relative;overflow:hidden}
+ .au-visual[data-cover="model"] #au-cloud,.au-visual[data-cover="frequency"] .au-model{display:none}
+ .au-mode{border-top:0;padding-top:0;background:none}
+ .au-mode img{aspect-ratio:661/295}
+ .au-visual[data-cover="frequency"] .au-mode{padding-top:9px}
+ .au-visual[data-cover="frequency"] #au-cloud:after{content:"VA One · 模态位移云图";display:block;color:#575c65;font-size:12px;padding:8px 0 4px}
+ html[lang=en] .au-visual[data-cover="frequency"] #au-cloud:after{content:"VA One · Modal displacement"}
+ .au-frequency{margin:4px -6px 0}
+ .au-model{padding-bottom:0}
+}
+
+@media(max-height:470px) and (orientation:landscape){
+ .au-stage{margin-bottom:86px;height:calc(100% - 86px)}
+ .au-notes{bottom:52px;padding-block:2px;font-size:12px}
+ .au-toolbar{bottom:4px}
+}
+.au-modal button:focus-visible,.au-modal a:focus-visible{outline-offset:0}
+
+#acoustics .au-title>span{display:inline-block}
+#acoustics .au-intro p{text-wrap:pretty}
